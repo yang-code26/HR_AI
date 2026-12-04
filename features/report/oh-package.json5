@@ -1,0 +1,13 @@
+{
+  "name": "@hrai/report",
+  "version": "1.0.0",
+  "description": "实验报告",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@hrai/uicomponent": "file:../../commons/uicomponent",
+    "@hrai/datastore": "file:../../commons/datastore",
+    "@hrai/utils": "file:../../commons/utils"
+  }
+}

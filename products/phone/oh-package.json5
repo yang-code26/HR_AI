@@ -1,0 +1,18 @@
+{
+  "name": "@hrai/phone",
+  "version": "1.0.0",
+  "description": "应用入口模块（HAP）",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@hrai/dashboard": "file:../../features/dashboard",
+    "@hrai/talent": "file:../../features/talent",
+    "@hrai/performance": "file:../../features/performance",
+    "@hrai/bias": "file:../../features/bias",
+    "@hrai/report": "file:../../features/report",
+    "@hrai/uicomponent": "file:../../commons/uicomponent",
+    "@hrai/datastore": "file:../../commons/datastore",
+    "@hrai/utils": "file:../../commons/utils"
+  }
+}

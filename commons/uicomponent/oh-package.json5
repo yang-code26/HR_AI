@@ -1,0 +1,12 @@
+{
+  "name": "@hrai/uicomponent",
+  "version": "1.0.0",
+  "description": "公共 UI 层：主题色板、统计卡、五类 Canvas 图表",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@hrai/datastore": "file:../../commons/datastore",
+    "@hrai/utils": "file:../../commons/utils"
+  }
+}

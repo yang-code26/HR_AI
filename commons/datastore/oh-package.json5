@@ -1,0 +1,10 @@
+{
+  "name": "@hrai/datastore",
+  "version": "1.0.0",
+  "description": "数据层：候选人/绩效/学员数据集",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+  }
+}

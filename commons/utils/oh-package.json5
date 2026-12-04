@@ -1,0 +1,11 @@
+{
+  "name": "@hrai/utils",
+  "version": "1.0.0",
+  "description": "算法层：k-means 分群、绩效预测、偏见检测",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@hrai/datastore": "file:../../commons/datastore"
+  }
+}

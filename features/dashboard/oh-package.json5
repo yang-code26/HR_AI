@@ -1,0 +1,13 @@
+{
+  "name": "@hrai/dashboard",
+  "version": "1.0.0",
+  "description": "实验驾驶舱",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@hrai/uicomponent": "file:../../commons/uicomponent",
+    "@hrai/utils": "file:../../commons/utils",
+    "@hrai/datastore": "file:../../commons/datastore"
+  }
+}

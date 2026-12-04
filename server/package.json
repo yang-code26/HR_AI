@@ -1,0 +1,14 @@
+{
+  "name": "hr-ai-server",
+  "version": "1.0.0",
+  "description": "HR_AI 智能人才实验平台 - 账号服务（阶段一）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node migrate-to-mysql.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "mysql2": "^3.24.6"
+  }
+}

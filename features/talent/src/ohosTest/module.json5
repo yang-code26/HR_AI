@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "talent_test",
+    "type": "feature",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false
+  }
+}

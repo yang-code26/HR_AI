@@ -1,0 +1,32 @@
+[
+  {
+    "phone": "13700009999",
+    "salt": "7f3eec1195ac8976e3c087c384cb0828",
+    "hash": "30ff99d8b1acf45439fe468a30d9bbdedf2561de8a47337eb049e5df5b2a03dd",
+    "role": "student",
+    "createdAt": "2026-11-25T14:47:37.127Z"
+  },
+  {
+    "phone": "13600008888",
+    "salt": "f0d5d51f3a786bb415bb293fe04a03a5",
+    "hash": "cb43d089c8fe25041732c0cd2cf5e74232140d841c2cd7d95fa1a347c865e657",
+    "role": "student",
+    "createdAt": "2026-11-25T14:52:30.752Z"
+  },
+  {
+    "phone": "13500007777",
+    "salt": "fb73cff549e2b0c72bbf1112653e349e",
+    "hash": "200bdfcf88c128f2d58a22df83bb66f10409fdf9ecf291de43ceaa5a73fefc87",
+    "role": "student",
+    "createdAt": "2026-11-25T15:03:21.301Z",
+    "studentNo": "S2026100"
+  },
+  {
+    "phone": "13400006666",
+    "salt": "1daf69cb87147d1c25f39e5ad0735552",
+    "hash": "e44f5896b7b1dc22eb9cfc5a375f950cfb4f88275f1d4b39b95161e5657ac0c7",
+    "role": "student",
+    "studentNo": "S2026050",
+    "createdAt": "2026-11-25T15:16:51.537Z"
+  }
+]
